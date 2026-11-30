@@ -31,6 +31,7 @@ run_step "Install uv" ../common/uv.sh
 run_step "Install rustup" ../common/rustup.sh
 export PATH="$HOME/.cargo/bin:$PATH"
 run_step "Install tools by cargo" cargo install --locked tlrc tree-sitter-cli
+run_step "Install mise" ../common/mise.sh
 run_step "Install herdr" scripts/herdr.sh
 run_step "Install neovim" scripts/neovim.sh
 run_step "Install yazi" scripts/yazi.sh

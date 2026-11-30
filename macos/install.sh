@@ -18,6 +18,7 @@ run_step "Chezmoi initialize" chezmoi init zxkyjimmy --apply --force
 run_step "ssh key generate" ../common/ssh.sh
 run_step "Install uv" ../common/uv.sh
 run_step "Install rustup" ../common/rustup.sh
+run_step "Install mise" ../common/mise.sh
 run_step "Setting AI agent attribution" ../common/ai-attribution.sh
 run_step "Install Zsh Completion" ../common/zsh-completion.sh
 
