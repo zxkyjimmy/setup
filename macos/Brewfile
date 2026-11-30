@@ -1,0 +1,77 @@
+# CLI Tools
+brew "tree"
+brew "htop"
+brew "btop"
+brew "nvtop"
+brew "chezmoi"
+brew "cmake"
+brew "git"
+brew "lazygit"
+brew "git-delta"
+brew "gh"
+brew "python"
+brew "neovim"
+brew "tree-sitter-cli"
+brew "openssh"
+brew "tmux"
+brew "herdr"
+brew "podman"
+brew "television"
+brew "tlrc"
+brew "yazi"
+brew "bat"
+brew "jq"
+brew "eza"
+brew "fd"
+brew "fzf"
+brew "ripgrep"
+brew "rsync"
+brew "ffmpeg"
+brew "zoxide"
+brew "fastfetch"
+
+# Font
+cask "font-annotationmono-nerd-font"
+cask "font-caskaydia-cove-nerd-font"
+cask "font-meslo-lg-nerd-font"
+cask "font-monaspice-nerd-font"
+cask "font-sauce-code-pro-nerd-font"
+
+# applications
+cask "miniconda"
+cask "mos"
+cask "the-unarchiver"
+cask "topnotch"
+cask "keyboardcleantool"
+cask "slack"
+cask "telegram"
+cask "discord"
+cask "notion"
+cask "webex"
+cask "zotero"
+
+# Web browser
+cask "google-chrome"
+cask "thebrowsercompany-dia"
+
+# Coding
+cask "ghostty"
+cask "visual-studio-code"
+cask "zed"
+
+# AI desktop app
+cask "claude"
+cask "chatgpt"
+cask "antigravity"
+
+# AI agents in the terminal
+cask "claude-code@latest"
+cask "codex"
+cask "antigravity-cli"
+
+# Microsoft products
+# cask "microsoft-auto-update"
+# cask "microsoft-word"
+# cask "microsoft-excel"
+# cask "microsoft-powerpoint"
+# cask "windows-app"
