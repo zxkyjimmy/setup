@@ -13,17 +13,19 @@ casks=(
   windows-app
 )
 
-# Download all casks concurrently
-brew fetch --cask --retry "${casks[@]}"
-
-# Install all casks in a single invocation
+# Install Microsoft applications
 if ! brew install --cask "${casks[@]}"; then
-  sleep 15
-
-  # Retry missing casks individually
-  for cask in "${casks[@]}"; do
-    if ! brew list --cask "$cask" &>/dev/null; then
-      brew install --cask "$cask"
-    fi
-  done
+  # Microsoft Office installers may fail during the postinstall stage.
+  # The licensing postinstall script may fail with:
+  #   "Licensing helper: Cannot stop V3; restoring the previous service state"
+  # The applications may still be installed fand functional despite the error.
+  # Treat these failures as non-fatal to allow the setup process to continue.
+  printf '\033[33m⚠ Microsoft cask installation completed with errors.\033[0m\n' >&2
 fi
+
+# Delegate updates to Microsoft AutoUpdate
+for cask in "${casks[@]}"; do
+  if brew list --cask "$cask" &>/dev/null; then
+    brew pin --cask "$cask"
+  fi
+done
