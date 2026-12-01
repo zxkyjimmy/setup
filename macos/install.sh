@@ -16,6 +16,7 @@ run_step "Homebrew packages" \
   brew bundle install --no-upgrade --file=Brewfile --verbose
 run_step "Chezmoi initialize" chezmoi init zxkyjimmy --apply --force
 run_step "ssh key generate" ../common/ssh.sh
+run_step "Setting Desktop keybindings" scripts/keybinds.sh
 run_step "Install uv" ../common/uv.sh
 run_step "Install rustup" ../common/rustup.sh
 run_step "Install mise" ../common/mise.sh
