@@ -24,6 +24,7 @@ run_step "Install Claude Code" ../common/claude.sh
 run_step "Install Codex" ../common/codex.sh
 run_step "Install Antigravity" ../common/antigravity.sh
 run_step "Setting AI agent attribution" ../common/ai-attribution.sh
+run_step "Install skills" ../common/skills.sh
 
 # Generated completions by ${ZDOTDIR:-$HOME}/.completions.zsh
 # run_step "Install Zsh Completion" ../common/zsh-completion.sh
