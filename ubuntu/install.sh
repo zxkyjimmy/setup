@@ -42,7 +42,9 @@ run_step "Install Claude Code" scripts/claude.sh
 run_step "Install Codex" scripts/codex.sh
 run_step "Install Antigravity" scripts/antigravity.sh
 run_step "Setting AI agent attribution" ../common/ai-attribution.sh
-run_step "Install Zsh Completion" ../common/zsh-completion.sh
+
+# Generated completions by ${ZDOTDIR:-$HOME}/.completions.zsh
+# run_step "Install Zsh Completion" ../common/zsh-completion.sh
 
 ip=$(curl https://ipinfo.io/ip)
 echo $ip

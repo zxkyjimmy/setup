@@ -18,7 +18,11 @@ mkdir -p "$completion_dir"
 # Rustup and Cargo
 if command -v rustup >/dev/null 2>&1; then
   rustup completions zsh > "$completion_dir/_rustup"
-  rustup completions zsh cargo > "$completion_dir/_cargo"
+
+  # using MenkeTechnologies/zsh-cargo-completion for _cargo
+  # rustup completions zsh cargo > "$completion_dir/_cargo"
+
+  # using ohmyzsh plugin by chezmoi for _rustc
 fi
 
 # Herdr
