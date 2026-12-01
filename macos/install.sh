@@ -19,6 +19,9 @@ run_step "ssh key generate" ../common/ssh.sh
 run_step "Install uv" ../common/uv.sh
 run_step "Install rustup" ../common/rustup.sh
 run_step "Install mise" ../common/mise.sh
+run_step "Install Claude Code" ../common/claude.sh
+run_step "Install Codex" ../common/codex.sh
+run_step "Install Antigravity" ../common/antigravity.sh
 run_step "Setting AI agent attribution" ../common/ai-attribution.sh
 
 # Generated completions by ${ZDOTDIR:-$HOME}/.completions.zsh

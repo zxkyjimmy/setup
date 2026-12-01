@@ -16,6 +16,7 @@ run_step "ssh key generate" ../common/ssh.sh
 run_step "Set Time Zone" sudo timedatectl set-timezone Asia/Taipei
 if [ "$XDG_CURRENT_DESKTOP" = "ubuntu:GNOME" ]; then
   run_step "Install Nerd Fonts" scripts/font.sh
+  run_step "Setting Desktop keybindings" scripts/keybinds.sh
 fi
 run_step "Install Miniconda3" scripts/conda.sh
 
@@ -38,9 +39,9 @@ run_step "Install yazi" scripts/yazi.sh
 
 run_step "Install Ghostty" scripts/ghostty.sh
 run_step "Install VS Code" scripts/vscode.sh
-run_step "Install Claude Code" scripts/claude.sh
-run_step "Install Codex" scripts/codex.sh
-run_step "Install Antigravity" scripts/antigravity.sh
+run_step "Install Claude Code" ../common/claude.sh
+run_step "Install Codex" ../common/codex.sh
+run_step "Install Antigravity" ../common/antigravity.sh
 run_step "Setting AI agent attribution" ../common/ai-attribution.sh
 
 # Generated completions by ${ZDOTDIR:-$HOME}/.completions.zsh
