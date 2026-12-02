@@ -13,6 +13,13 @@ npx --yes skills@latest add mattpocock/skills \
   --skill '*' \
   --yes
 
+# Herdr
+npx --yes skills@latest add herdrdev/herdr \
+  --global \
+  --agent claude-code codex antigravity-cli \
+  --skill herdr \
+  --yes
+
 # Autonomous research and optimization
 npx --yes skills@latest add uditgoenka/autoresearch \
   --global \
