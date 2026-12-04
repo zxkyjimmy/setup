@@ -56,6 +56,7 @@ cask "thebrowsercompany-dia"
 
 # Coding
 cask "ghostty"
+cask "rex-app"
 cask "visual-studio-code"
 cask "zed"
 
