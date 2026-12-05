@@ -20,11 +20,12 @@ run_step "Setting Desktop keybindings" scripts/keybinds.sh
 run_step "Install uv" ../common/uv.sh
 run_step "Install rustup" ../common/rustup.sh
 run_step "Install mise" ../common/mise.sh
-run_step "Install Claude Code" ../common/claude.sh
-run_step "Install Codex" ../common/codex.sh
-run_step "Install Antigravity" ../common/antigravity.sh
-run_step "Setting AI agent attribution" ../common/ai-attribution.sh
-run_step "Install skills" ../common/skills.sh
+run_step "Install Claude Code" ../common/agent/claude.sh
+run_step "Install Codex" ../common/agent/codex.sh
+run_step "Install Antigravity" ../common/agent/antigravity.sh
+run_step "Setting AI agent attribution" ../common/agent/ai-attribution.sh
+run_step "Install skills" ../common/agent/skills.sh
+run_step "Install plugins" ../common/agent/plugins.sh
 
 # Generated completions by ${ZDOTDIR:-$HOME}/.completions.zsh
 # run_step "Install Zsh Completion" ../common/zsh-completion.sh

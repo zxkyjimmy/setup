@@ -39,11 +39,12 @@ run_step "Install yazi" scripts/yazi.sh
 
 run_step "Install Ghostty" scripts/ghostty.sh
 run_step "Install VS Code" scripts/vscode.sh
-run_step "Install Claude Code" ../common/claude.sh
-run_step "Install Codex" ../common/codex.sh
-run_step "Install Antigravity" ../common/antigravity.sh
-run_step "Setting AI agent attribution" ../common/ai-attribution.sh
-run_step "Install skills" ../common/skills.sh
+run_step "Install Claude Code" ../common/agent/claude.sh
+run_step "Install Codex" ../common/agent/codex.sh
+run_step "Install Antigravity" ../common/agent/antigravity.sh
+run_step "Setting AI agent attribution" ../common/agent/ai-attribution.sh
+run_step "Install skills" ../common/agent/skills.sh
+run_step "Install plugins" ../common/agent/plugins.sh
 run_step "Install Rex" scripts/rex.sh
 
 # Generated completions by ${ZDOTDIR:-$HOME}/.completions.zsh

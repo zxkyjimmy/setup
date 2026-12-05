@@ -52,7 +52,7 @@ scientific_skills=(
 npx --yes skills@latest add K-Dense-AI/scientific-agent-skills \
   --global \
   --agent claude-code codex antigravity-cli \
-  --skill "${scientific_skills[@]}"\
+  --skill "${scientific_skills[@]}" \
   --yes
 
 # Experiment tracking
