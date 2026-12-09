@@ -1,4 +1,5 @@
 # CLI Tools
+brew "wget"
 brew "tree"
 brew "htop"
 brew "btop"
