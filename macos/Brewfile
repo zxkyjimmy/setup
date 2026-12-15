@@ -1,0 +1,68 @@
+# CLI Tools
+brew "wget"
+brew "tree"
+brew "htop"
+brew "btop"
+brew "nvtop"
+brew "chezmoi"
+brew "python"
+brew "openssh"
+brew "podman"
+brew "rsync"
+brew "ffmpeg"
+
+# Git tools
+brew "git"
+brew "delta"
+brew "gh"
+brew "lazygit"
+
+# Build tools
+brew "cmake"
+brew "ninja"
+
+# File management and shell utilities
+brew "bat"
+brew "eza"
+brew "fastfetch"
+brew "fd"
+brew "fzf"
+brew "jq"
+brew "ripgrep"
+brew "yazi"
+brew "zoxide"
+
+# Font
+cask "font-annotationmono-nerd-font"
+cask "font-caskaydia-cove-nerd-font"
+cask "font-meslo-lg-nerd-font"
+cask "font-monaspice-nerd-font"
+cask "font-sauce-code-pro-nerd-font"
+
+# applications
+cask "miniconda"
+cask "mos"
+cask "the-unarchiver"
+cask "topnotch"
+cask "keyboardcleantool"
+cask "slack"
+cask "telegram"
+cask "discord"
+cask "notion"
+cask "webex"
+cask "zotero"
+
+# Web browser
+cask "google-chrome"
+cask "thebrowsercompany-dia"
+
+# Coding
+cask "ghostty"
+cask "rex-app"
+cask "visual-studio-code"
+cask "zed"
+
+# AI desktop app
+cask "claude"
+cask "chatgpt"
+cask "antigravity"
