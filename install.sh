@@ -17,6 +17,10 @@ if [[ "$platform" == "Linux" ]]; then
   if [[ -n "${WSL_DISTRO_NAME:-}" ]] ||
     grep -Eqi '(microsoft|wsl)' /proc/sys/kernel/osrelease; then
     platform="wsl"
+  elif [[ "$platform" == "arch" ]] &&
+    [[ -d /usr/share/omarchy/config ||
+       -d "$HOME/.local/share/omarchy/config" ]]; then
+    platform="omarchy"
   fi
 fi
 
@@ -26,6 +30,9 @@ case "$platform" in
     ;;
   ubuntu)
     ubuntu/install.sh
+    ;;
+  omarchy)
+    omarchy/install.sh
     ;;
   *)
     echo "Unsupported platform: $platform" >&2
