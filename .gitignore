@@ -1,0 +1,11 @@
+miniconda.sh
+cuda-keyring_1.1-1_all.deb
+nvim-linux-x86_64.tar.gz
+gitstatus/
+
+# Font
+CascadiaCode*
+SourceCodePro*
+Monaspace*
+Meslo*
+AnnotationMono*
