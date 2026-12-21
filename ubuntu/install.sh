@@ -20,15 +20,17 @@ if [ "$XDG_CURRENT_DESKTOP" = "ubuntu:GNOME" ]; then
 fi
 run_step "Install Miniconda3" scripts/conda.sh
 
+run_step "Install uv" ../common/uv.sh
+
 gpu=$(lspci | grep -i '.* vga .* nvidia .*' || echo "")
 shopt -s nocasematch
 if [[ $gpu == *' nvidia '* ]]; then
   run_step "Install CUDA and nvidia-container-toolkit" \
     scripts/cuda.sh
+  run_step "Install nvitop" uv tool install nvitop
 fi
 shopt -u nocasematch
 
-run_step "Install uv" ../common/uv.sh
 run_step "Install rustup" ../common/rustup.sh
 run_step "Install mise" ../common/mise.sh
 run_step "Install leaf" ../common/leaf.sh

@@ -16,19 +16,38 @@ run_step "Install chezmoi" sudo pacman -S --needed --noconfirm chezmoi
 run_step "Remove existing config" rm -rf ~/.config/ghostty/config ~/.config/nvim
 run_step "Apply chezmoi" chezmoi init zxkyjimmy --apply --force
 
+# tools
+run_step "Install tools" sudo pacman -S --needed --noconfirm \
+  github-cli \
+  ninja \
+  yazi
+
 # gitstatus for SHA-256
 run_step "Install wget" sudo pacman -S --needed --noconfirm wget
 run_step "Install gitstatus" ../common/gitstatus.sh
 
-# Ghostty
-run_step "Install Ghostty" scripts/ghostty.sh
+# leaf
+run_step "Install leaf" ../common/leaf.sh
+
+# pre-commit
+run_step "Install pre-commit" uv tool install pre-commit
+
+# Install nvitop if an NVIDIA GPU is present
+if omarchy-hw-nvidia; then
+  run_step "Install nvitop" uv tool install nvitop
+fi
+
+# mise install tools
+run_step "Install mise tools" mise install
 
 # AI agents
-run_step "Install node by mise" mise install
 run_step "Install AI agents" scripts/agents.sh
 run_step "Setting AI agent attribution" ../common/agent/ai-attribution.sh
 run_step "Install skills" ../common/agent/skills.sh
 run_step "Install plugins" ../common/agent/plugins.sh
+
+# Ghostty
+run_step "Install Ghostty" scripts/ghostty.sh
 
 # Rex server
 run_step "Install Rex" ../ubuntu/scripts/rex.sh
