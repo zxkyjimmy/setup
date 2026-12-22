@@ -1,0 +1,18 @@
+# zsh
+zsh
+omarchy-zsh
+
+# Tools
+wget
+htop
+chezmoi
+github-cli
+ninja
+yazi
+
+# Fonts
+ttf-cascadia-code-nerd
+ttf-sourcecodepro-nerd
+otf-monaspace-nerd
+ttf-meslo-nerd
+ttf-annotationmono-nerd
