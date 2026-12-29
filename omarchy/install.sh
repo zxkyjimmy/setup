@@ -34,6 +34,9 @@ run_step "Install leaf" ../common/leaf.sh
 # pre-commit
 run_step "Install pre-commit" uv tool install pre-commit
 
+# Astral tools
+run_step "Install Astral tools" uv tool install ty ruff
+
 # Install nvitop if an NVIDIA GPU is present
 if omarchy-hw-nvidia; then
   run_step "Install nvitop" uv tool install nvitop

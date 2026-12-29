@@ -60,6 +60,7 @@ cask "ghostty"
 cask "rex-app"
 cask "visual-studio-code"
 cask "zed"
+cask "winc"
 
 # AI desktop app
 cask "claude"

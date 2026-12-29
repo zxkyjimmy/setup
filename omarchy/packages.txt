@@ -11,6 +11,9 @@ github-cli
 ninja
 yazi
 
+# IDE
+winc
+
 # Fonts
 ttf-cascadia-code-nerd
 ttf-sourcecodepro-nerd
