@@ -55,6 +55,9 @@ run_step "Install plugins" ../common/agent/plugins.sh
 # Ghostty
 run_step "Install Ghostty" scripts/ghostty.sh
 
+# VS Code
+run_step "Install VS Code" omarchy install editor vscode
+
 # Rex server
 run_step "Install Rex" ../ubuntu/scripts/rex.sh
 
